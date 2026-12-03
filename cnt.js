@@ -64,6 +64,63 @@
 
 
 
+// const flag = document.querySelector(".Flag");
+// const timeEl = document.querySelector("h4");
+// const countEl = document.querySelector("h1");
+// const TARGET_MS = 63_000; // 1 min 3 sec
+
+// let timer = null;
+// let elapsed = 0;
+// let startTime = 0;
+
+// flag.hidden = true;
+
+// const ring = () => new Audio("sounds/ring.mp3").play();
+
+// const render = (ms) => {
+//   const m = Math.floor(ms / 60_000);
+//   const s = Math.floor((ms % 60_000) / 1000);
+//   const cs = Math.floor((ms % 1000) / 10);
+//   timeEl.textContent = `${m}:${String(s).padStart(2, "0")}:${String(cs).padStart(2, "0")}`;
+// };
+
+// const stop = () => {
+//   clearInterval(timer);
+//   timer = null;
+// };
+
+// const toggle = () => {
+//   if (timer) {
+//     elapsed += Date.now() - startTime;
+//     return stop();
+//   }
+//   if (elapsed === 0 || elapsed >= TARGET_MS) {
+//     elapsed = 0;
+//     flag.hidden = true;
+//     countEl.textContent = Number(countEl.textContent) + 1;
+//   }
+//   startTime = Date.now();
+//   timer = setInterval(() => {
+//     const total = elapsed + (Date.now() - startTime);
+//     if (total >= TARGET_MS) {
+//       render(TARGET_MS);
+//       elapsed = TARGET_MS;
+//       flag.hidden = false;
+//       ring();
+//       return stop();
+//     }
+//     render(total);
+//   }, 10);
+// };
+
+// document.addEventListener("keydown", (e) => {
+//   if (e.code === "Space" && !e.repeat) {
+//     e.preventDefault();
+//     toggle();
+//   }
+// });
+
+
 const flag = document.querySelector(".Flag");
 const timeEl = document.querySelector("h4");
 const countEl = document.querySelector("h1");
@@ -119,7 +176,4 @@ document.addEventListener("keydown", (e) => {
     toggle();
   }
 });
-
-
-
 

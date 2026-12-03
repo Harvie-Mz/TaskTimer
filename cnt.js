@@ -153,7 +153,7 @@ const toggle = () => {
   }
   if (elapsed === 0 || elapsed >= TARGET_MS) {
     elapsed = 0;
-    flag.hidden = false;
+    flag.hidden = true;
     countEl.textContent = Number(countEl.textContent) + 1;
   }
   startTime = Date.now();

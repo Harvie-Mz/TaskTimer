@@ -153,7 +153,7 @@ const toggle = () => {
   }
   if (elapsed === 0 || elapsed >= TARGET_MS) {
     elapsed = 0;
-    flag.hidden = true;
+    flag.hidden = false;
     countEl.textContent = Number(countEl.textContent) + 1;
   }
   startTime = Date.now();
@@ -162,7 +162,7 @@ const toggle = () => {
     if (total >= TARGET_MS) {
       render(TARGET_MS);
       elapsed = TARGET_MS;
-      flag.hidden = false;
+      flag.hidden = true;
       ring();
       return stop();
     }

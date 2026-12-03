@@ -121,7 +121,7 @@
 // });
 
 
-const flag = document.querySelector(".Flag");
+// const flag = document.querySelector(".Flag");
 const timeEl = document.querySelector("h4");
 const countEl = document.querySelector("h1");
 const TARGET_MS = 63_000; // 1 min 3 sec

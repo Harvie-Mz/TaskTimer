@@ -120,8 +120,9 @@
 //   }
 // });
 
-$(".Flag").toggle();
+
 const flag = document.querySelector(".Flag");
+flag.hidden = true;
 const timeEl = document.querySelector("h4");
 const countEl = document.querySelector("h1");
 const TARGET_MS = 63_000; // 1 min 3 sec
@@ -153,8 +154,7 @@ const toggle = () => {
   }
   if (elapsed === 0 || elapsed >= TARGET_MS) {
     elapsed = 0;
-    // flag.hidden = true;
-      $(".Flag").show();
+    flag.hidden = true;
     countEl.textContent = Number(countEl.textContent) + 1;
   }
   startTime = Date.now();
@@ -163,7 +163,7 @@ const toggle = () => {
     if (total >= TARGET_MS) {
       render(TARGET_MS);
       elapsed = TARGET_MS;
-      // flag.hidden = true;
+      flag.hidden = true;
         // $(".Flag").show();
       ring();
       return stop();

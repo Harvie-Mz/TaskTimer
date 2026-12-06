@@ -162,7 +162,7 @@ const toggle = () => {
     if (total >= TARGET_MS) {
       render(TARGET_MS);
       elapsed = TARGET_MS;
-      flag.hidden = false;
+      flag.hidden = true;
       ring();
       return stop();
     }
